@@ -1,5 +1,8 @@
 # Spinning Mill Process Optimization & ROI Decision-Support Suite
 
+[![Live Demo](https://shields.io)](https://spinning-mill-roi.streamlit.app)
+
+
 An end-to-end financial impact and decision-support toolkit designed for spinning mill operations, process audits, and ERP costing validation. Built on 27 years of practical yarn-spinning technology experience, this project translates key shop-floor process parameters into actionable rupee savings across five core optimization levers.
 
 ---
